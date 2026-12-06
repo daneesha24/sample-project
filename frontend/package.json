@@ -1,0 +1,13 @@
+{
+  "name": "library-frontend",
+  "version": "1.0.0",
+  "description": "Frontend UI server for the Simple Library Management System.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

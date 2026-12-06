@@ -1,0 +1,16 @@
+{
+  "name": "simple-library-management",
+  "version": "1.0.0",
+  "description": "Zero-dependency Simple Library Management System split into frontend/ and backend/ folders.",
+  "type": "module",
+  "scripts": {
+    "start": "node start.js",
+    "dev": "node start.js --watch",
+    "start:backend": "node backend/src/server.js",
+    "start:frontend": "node frontend/server.js",
+    "test": "node --test backend/test/server.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
